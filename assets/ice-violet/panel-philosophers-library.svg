@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340" role="img" aria-label="PHILOSOPHER'S LIBRARY: Thinkers, ideas and |a wisdom journal.">
+<defs>
+  <filter id="ink-panel-philosophers-library" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="rough-panel-philosophers-library" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="3" result="g"/>
+    <feDisplacementMap in="SourceGraphic" in2="g" scale="1.6" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="tone-panel-philosophers-library" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <circle cx="3.5" cy="3.5" r="1.25" fill="#5b21b6"/>
+  </pattern>
+  <linearGradient id="paperfade-panel-philosophers-library" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#07070d" stop-opacity="1"/><stop offset="1" stop-color="#07070d" stop-opacity="0"/>
+  </linearGradient>
+  <pattern id="tone-fine-panel-philosophers-library" width="4.5" height="4.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <circle cx="2.25" cy="2.25" r="0.75" fill="#5b21b6"/>
+  </pattern>
+  <linearGradient id="fade-panel-philosophers-library" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity="1"/>
+  </linearGradient>
+  <radialGradient id="glow-panel-philosophers-library"><stop offset="0" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <mask id="fademask-panel-philosophers-library"><rect width="100%" height="100%" fill="url(#fade-panel-philosophers-library)"/></mask>
+</defs>
+<rect width="600" height="340" fill="#07070d"/>
+<rect x="300" y="0" width="300" height="340" fill="url(#tone-panel-philosophers-library)" opacity="0.35"/>
+<path d="M605.5 167L970 166L969.8 177.5ZM554 180.3L965.2 235.3L963.6 246.1ZM603.8 195.4L960.8 262.5L959.5 269.1ZM560 196.1L951.1 304L949.8 308.6ZM594.9 212.3L946.3 320.3L942.3 332.3ZM555.8 204.5L938.3 343.7L936.1 349.7ZM584.1 226L926.3 373.6L920.2 387.1ZM559 219.9L915.8 396.2L913.2 401.4ZM552.8 224.6L903.5 419.4L896 432.3ZM549.3 234.4L880.5 456.6L871.6 469.3ZM533.9 230.8L864 479.6L854.4 491.9ZM531.8 234L850.6 496.6L844.1 504.2ZM526.1 241.2L823.2 527.1L811.6 538.7ZM555.9 278.4L807.8 542.3L802.1 547.7ZM548 286.1L781.7 565.5L772.4 573ZM526.2 265L768 576.4L762 581ZM505.6 251.9L734.1 600.5L726.3 605.5ZM522.8 299.7L703.6 619L691 625.8ZM505.9 279.6L681.5 630.6L674.1 634.3ZM497.4 274.2L661 640.3L653.1 643.7ZM486.7 260.4L643.2 647.8L629.9 652.9ZM492.2 308.8L599.5 663.1L593.3 664.9ZM476.1 271.4L581 668.2L567.1 671.7ZM476.4 319.5L542.5 676.7L533 678.3ZM465.4 283.1L522 680L512.5 681.2ZM455.4 265.5L484 683.9L471.6 684.6ZM449.3 313.4L453.7 685L441.5 684.9ZM439.6 305L416.2 683.9L406.8 683.2ZM437.4 293L403.9 683L393.9 682ZM429.4 288L368.7 678.6L359.5 677.1ZM419.2 294.5L334.5 672L325.2 669.8ZM401.9 285.8L261.2 649.5L253.8 646.6ZM373.1 299L194 617.6L188.2 614.3ZM376.8 284.1L184.1 611.9L171.1 603.9ZM390.5 246L148.2 588.4L136.4 579.8ZM358.1 274.1L118.6 565.7L111.6 559.8ZM360.6 264.3L107.4 556.2L96.6 546.4ZM351.5 247.1L54.3 502.4L46.8 493.3ZM346.1 243.7L40.3 485.2L30.9 472.8ZM358.9 228.6L24.9 464.5L22.3 460.8ZM321.2 242.2L6 435.7L2 429ZM319.2 225.8L-18.7 390.2L-24.3 378.1ZM340.4 201.4L-42.1 333L-44.8 324.9ZM341.8 191.4L-54.1 292.5L-56.2 284ZM310.3 192.5L-58.8 272.2L-61.5 258.5ZM306.1 183.3L-64.9 237.6L-66.7 223.8ZM307.3 174.2L-68.6 203.6L-69.2 193.2ZM336.7 170.1L-69.2 193.5L-69.7 183.7ZM291.5 164L-70 166.2L-69.9 157.2ZM296.1 145.8L-66.5 104.7L-65.5 96.5ZM329.8 142L-62.2 75.2L-59.1 59.2ZM329.5 136.3L-57.3 50.9L-54.3 38.4ZM316 123L-48.6 17.2L-43.7 1.8ZM314.1 104.7L-28.3 -39L-22.2 -52.7ZM354.8 91.9L34.8 -148L40.4 -155.4ZM358.3 76.5L73.2 -193.4L78.8 -199.1ZM354.6 56.8L104.1 -223.3L108 -226.7ZM381.3 77.8L123.1 -239.4L133.6 -247.7ZM384 72.5L145.4 -256.4L150.2 -259.9ZM375.2 49.5L162.1 -268L172.6 -274.8ZM394.4 72.2L180.5 -279.7L185.1 -282.5ZM395.3 47.6L227.4 -304.9L233.2 -307.7ZM412 60.7L269.3 -322.6L274.9 -324.6ZM421.5 33.7L333.3 -341.7L346.1 -344.5ZM440.5 12.8L412.2 -353.6L422.9 -354.3ZM448 60L436.3 -354.8L444.3 -355ZM457.9 37.7L474.5 -354.4L489.9 -353.5ZM459.3 57.8L486.5 -353.7L503 -352.3ZM473.9 29.7L533 -348.3L547.9 -345.7ZM473.6 51.8L549.5 -345.4L562.5 -342.7ZM483.7 49.8L591.4 -335.4L601 -332.6ZM502.8 24L629.1 -323.2L635.5 -320.8ZM504.7 40.4L651.9 -314.2L666.4 -307.8ZM519.3 29.6L679.7 -301.5L694.4 -294ZM524.2 28.6L694.8 -293.8L702.2 -289.7ZM543.4 52L777.6 -238.8L785.2 -232.6ZM550.2 59.9L806.6 -213.5L810.7 -209.5ZM531.6 88.3L823.6 -196.7L834.2 -185.4ZM527.8 97L836.9 -182.4L845.9 -172.2ZM546.3 86.6L849 -168.4L857.7 -157.8ZM554.8 94.9L878.4 -129.7L885.9 -118.5ZM560.4 100.9L897.8 -99.4L901.6 -92.7ZM569.4 99.4L903.7 -89.1L907.9 -81.5ZM543.8 119.1L915.8 -66.2L918.2 -61.2ZM553.3 126.9L936.4 -18.9L939.2 -11.4ZM568.3 134.5L952.9 32.7L954.2 37.9ZM596.3 144.7L963.9 85.4L966.1 101.5ZM549.9 157L967.9 118.7L968.7 128.5Z" fill="#9cc4ff" opacity="0.85"/>
+<rect x="0" y="0" width="300" height="340" fill="#07070d"/><rect x="300" y="0" width="70" height="340" fill="url(#paperfade-panel-philosophers-library)"/>
+<circle cx="450" cy="165" r="104" fill="#07070d"/>
+<g transform="translate(450 165)"><g filter="url(#ink-panel-philosophers-library)">
+    <path d="M0 -20 C-30 -40 -70 -40 -96 -28 L-96 52 C-70 40 -30 40 0 60Z" fill="#07070d" stroke="#9cc4ff" stroke-width="5"/>
+    <path d="M0 -20 C30 -40 70 -40 96 -28 L96 52 C70 40 30 40 0 60Z" fill="url(#tone-fine-panel-philosophers-library)" stroke="#9cc4ff" stroke-width="5"/>
+    <path d="M-84 -14 C-60 -24 -30 -22 -10 -10" stroke="#9cc4ff" stroke-width="1.6" fill="none"/><path d="M-84 -2 C-60 -12 -30 -10 -10 2" stroke="#9cc4ff" stroke-width="1.6" fill="none"/><path d="M-84 10 C-60 0 -30 2 -10 14" stroke="#9cc4ff" stroke-width="1.6" fill="none"/><path d="M-84 22 C-60 12 -30 14 -10 26" stroke="#9cc4ff" stroke-width="1.6" fill="none"/><path d="M-84 34 C-60 24 -30 26 -10 38" stroke="#9cc4ff" stroke-width="1.6" fill="none"/>
+    <path d="M0 -20 L0 60" stroke="#9cc4ff" stroke-width="4"/></g>
+    <path d="M-40 -87L-37.3 -80.7L-31 -78L-37.3 -75.3L-40 -69L-42.7 -75.3L-49 -78L-42.7 -80.7Z" fill="#9cc4ff"/><path d="M20 -98L21.8 -93.8L26 -92L21.8 -90.2L20 -86L18.2 -90.2L14 -92L18.2 -93.8Z" fill="#9cc4ff"/><path d="M62 -77L64.1 -72.1L69 -70L64.1 -67.9L62 -63L59.9 -67.9L55 -70L59.9 -72.1Z" fill="#9cc4ff"/><path d="M-74 -65L-72.5 -61.5L-69 -60L-72.5 -58.5L-74 -55L-75.5 -58.5L-79 -60L-75.5 -61.5Z" fill="#9cc4ff"/></g>
+<g font-family="'Impact','Haettenschweiler','Arial Narrow Bold','Arial Black',sans-serif">
+  <text x="40" y="118" font-size="44" fill="#9cc4ff" stroke="#07070d" stroke-width="6" paint-order="stroke">PHILOSOPHER'S</text>
+  <text x="40" y="166" font-size="44" fill="#9cc4ff" stroke="#07070d" stroke-width="6" paint-order="stroke">LIBRARY</text>
+</g>
+<g filter="url(#ink-panel-philosophers-library)"><path d="M36 183.6L42.1 183.5L48.2 182.2L54.3 183.3L60.4 181.7L66.5 182.7L72.6 181.4L78.7 182L84.8 181.7L90.9 181.5L97 181.8L103.1 181L109.2 181.3L115.3 180.9L121.4 180.8L127.5 181.7L133.6 180.3L139.7 180.9L145.8 180.9L151.9 181L158 180.5L164.1 181L170.2 181.5L176.3 181.2L182.4 181.1L188.5 181.3L194.6 181L200.7 182.1L206.8 181.4L212.9 182.2L219 182.3L225.1 181.9L231.2 182.3L237.3 183.4L243.4 183.7L249.5 184.7L255.6 184.6L261.7 183.9L267.8 184.3L273.9 183.9L280 184.2L280 184.2L273.9 183.9L267.8 184.3L261.7 183.9L255.6 184.6L249.5 184.7L243.4 184.8L237.3 185.3L231.2 184.7L225.1 184.7L219 185.7L212.9 186L206.8 185.4L200.7 186.7L194.6 185.5L188.5 185.9L182.4 185.8L176.3 186.7L170.2 186.4L164.1 186.3L158 185.5L151.9 186.9L145.8 186.7L139.7 186.6L133.6 185.5L127.5 187.6L121.4 186.3L115.3 186.4L109.2 186.4L103.1 186.3L97 186.6L90.9 186L84.8 185.9L78.7 185.9L72.6 185.3L66.5 186.1L60.4 184.6L54.3 185.7L48.2 184.2L42.1 184.7L36 183.6Z" fill="#9cc4ff"/><rect x="215.6" y="184.6" width="78.6" height="0.9" fill="#07070d" opacity="0.8"/><rect x="254.1" y="185.3" width="64.8" height="0.9" fill="#07070d" opacity="0.8"/><rect x="267.7" y="185.3" width="22.6" height="0.9" fill="#07070d" opacity="0.8"/><rect x="240.1" y="182.3" width="52.7" height="0.9" fill="#07070d" opacity="0.8"/><rect x="196.6" y="184.5" width="69.9" height="0.9" fill="#07070d" opacity="0.8"/><rect x="239" y="185.1" width="67.4" height="0.9" fill="#07070d" opacity="0.8"/></g>
+<text x="42" y="214" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#9cc4ff">Thinkers, ideas and</text><text x="42" y="234" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#9cc4ff">a wisdom journal.</text>
+<g transform="translate(42 282)">
+  <rect width="247.60000000000002" height="28" fill="#9cc4ff" filter="url(#rough-panel-philosophers-library)"/>
+  <text x="11" y="19" font-family="'Cascadia Mono','Consolas','SFMono-Regular',monospace" font-size="13" font-weight="700" fill="#07070d" letter-spacing="1.5">CLAUDE APP · NO REPO YET</text>
+</g>
+<g transform="translate(548 56) rotate(5)">
+    <rect x="-22" y="-22" width="44" height="44" rx="6.16" fill="#a855f7"/>
+    <rect x="-18" y="-18" width="36" height="36" rx="4.4" fill="none" stroke="#07070d" stroke-width="1.6"/>
+    <text x="0" y="7.48" text-anchor="middle" font-family="'Yu Mincho','MS Mincho','Noto Serif CJK JP',serif" font-weight="700" font-size="24.64" fill="#07070d">智</text>
+  </g>
+<rect x="8" y="8" width="584" height="324" fill="none" stroke="#9cc4ff" stroke-width="5" filter="url(#ink-panel-philosophers-library)"/>
+</svg>

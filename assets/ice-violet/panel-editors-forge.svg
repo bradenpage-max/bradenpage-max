@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340" role="img" aria-label="EDITOR'S FORGE: A code-first studio that |edits my vertical videos.">
+<defs>
+  <filter id="ink-panel-editors-forge" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="rough-panel-editors-forge" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="3" result="g"/>
+    <feDisplacementMap in="SourceGraphic" in2="g" scale="1.6" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="tone-panel-editors-forge" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <circle cx="3.5" cy="3.5" r="1.25" fill="#5b21b6"/>
+  </pattern>
+  <linearGradient id="paperfade-panel-editors-forge" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#07070d" stop-opacity="1"/><stop offset="1" stop-color="#07070d" stop-opacity="0"/>
+  </linearGradient>
+  <pattern id="tone-fine-panel-editors-forge" width="4.5" height="4.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <circle cx="2.25" cy="2.25" r="0.75" fill="#5b21b6"/>
+  </pattern>
+  <linearGradient id="fade-panel-editors-forge" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity="1"/>
+  </linearGradient>
+  <radialGradient id="glow-panel-editors-forge"><stop offset="0" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <mask id="fademask-panel-editors-forge"><rect width="100%" height="100%" fill="url(#fade-panel-editors-forge)"/></mask>
+</defs>
+<rect width="600" height="340" fill="#07070d"/>
+<rect x="300" y="0" width="300" height="340" fill="url(#tone-panel-editors-forge)" opacity="0.35"/>
+<path d="M561.1 166.4L970 163.9L969.8 179.2ZM561.7 175.4L968 210.9L967.6 215.2ZM597.6 184.7L966 229.2L964.8 238.2ZM584.6 192.9L960 266.4L958.2 274.9ZM546.3 192.5L951.7 301.9L948.4 313.4ZM555.3 200.9L944.6 325.6L939.7 339.9ZM546.2 203.9L934.2 354.7L930 364.9ZM561.6 216.5L924.1 378.7L920 387.4ZM581.7 241.8L902.4 421.3L895.7 432.8ZM559.4 241.7L877.8 460.6L873.5 466.7ZM535.4 230.6L866.7 476L857.8 487.7ZM527.8 231.1L849.7 497.6L843 505.6ZM545.5 252.9L838.1 511L827.1 523ZM543.3 266.3L808.2 541.9L796.1 553.1ZM542 277.5L784.2 563.4L774.3 571.5ZM520.1 257.2L770.4 574.6L759.3 583ZM526 305.4L701.6 620.1L693.1 624.7ZM496.7 262.3L678.7 632L671.1 635.6ZM513 303.3L668.5 636.8L662.3 639.7ZM490.2 270.2L641 648.6L630.5 652.7ZM478.1 280.3L575.3 669.7L570.7 670.8ZM468 278.6L535.7 677.9L527.2 679.2ZM463.1 277L517.8 680.6L503.2 682.3ZM461 323L493.9 683.1L478.4 684.2ZM451 307L457.8 684.9L449.5 685ZM431.3 290.2L378.2 680L368.2 678.5ZM419.2 294.8L337.9 672.8L321.9 669ZM399.1 310L282.2 657.2L273.2 654ZM402.1 269.3L235.1 638.5L231.1 636.7ZM386.1 282.4L206.3 624.3L196.7 619.1ZM390.2 256.3L171.9 604.4L158.2 595.4ZM365 274L132.9 577.1L127.7 573.1ZM349 278.1L109.2 557.8L97.8 547.5ZM374.3 241.5L89.9 540.1L78.5 528.9ZM366.9 238.8L66.6 516.3L55.7 504ZM342.8 242.5L30.9 472.8L26.2 466.3ZM347.6 228.4L9.3 440.9L6.6 436.6ZM331.2 221.2L-18.4 390.8L-21.7 383.8ZM325.9 214.3L-31.1 362.3L-35.2 351.9ZM312 211L-42.5 331.9L-44.1 327ZM318.7 201.6L-50.2 307L-51.6 302.2ZM329.3 191.4L-56.2 284L-59.7 268.2ZM345.4 179.7L-63.9 244.7L-66 229.6ZM329.1 174L-68.3 206.8L-68.8 200.1ZM301.9 173L-68.9 198.5L-69.5 187.7ZM333.6 162.1L-70 159.5L-69.6 145ZM314.4 153.2L-68.4 123.6L-67.7 115.9ZM343.2 149L-64.7 91.1L-63.7 84.5ZM345.5 145.7L-61.8 72.9L-60.9 68.2ZM325.8 132.9L-54.7 39.7L-52.2 30.1ZM301.6 117.7L-47.6 13.9L-43.1 -0.1ZM348.8 124.9L-35.8 -20.5L-30.9 -32.8ZM332.3 112.5L-26.3 -43.7L-23.5 -49.9ZM324.8 101.2L-14.4 -68.9L-12 -73.6ZM348.8 101.6L6.9 -107.2L11.5 -114.6ZM360.5 106.8L11.3 -114.1L16.8 -122.6ZM365.6 101.5L32.4 -144.9L36.5 -150.4ZM351.9 78L58.2 -176.9L63.5 -182.9ZM334.4 54.9L71.4 -191.5L75.5 -195.8ZM340.9 50.2L86 -206.4L97.6 -217.4ZM363.9 45.5L144.1 -255.5L148 -258.3ZM380.1 43.1L185.5 -282.7L197.5 -289.6ZM407.7 68.5L238.1 -309.9L244.6 -312.7ZM398.7 26.5L264.1 -320.6L274.6 -324.5ZM414.2 54.5L287.1 -328.8L292.6 -330.6ZM427.2 27.1L362.3 -347.5L368.2 -348.5ZM433.7 39.5L380.4 -350.3L385.6 -351ZM444 50.4L419.6 -354.1L425.7 -354.4ZM446.8 5.1L435 -354.8L444.3 -355ZM464.7 21.1L495.3 -353L510.4 -351.5ZM472.1 38.4L533 -348.3L546.2 -346ZM484.4 25.4L570.1 -340.9L578.5 -338.9ZM478.5 66.4L588.9 -336.1L600.1 -332.9ZM498.7 32.7L626.4 -324.2L633 -321.7ZM494.5 54.3L638.3 -319.7L649.5 -315.2ZM521.8 25.4L681.2 -300.8L694.3 -294.1ZM522.8 55.8L735 -270L741.8 -265.4ZM541.4 68.3L802.6 -217.2L811.7 -208.6ZM545 84.4L843.7 -174.7L849.2 -168.2ZM533.8 106.5L874.5 -135.3L878.2 -130.1ZM547.4 102.6L885.5 -119.1L890 -112.2ZM582.9 90.4L899.8 -95.9L907 -83ZM591.9 95.5L915.1 -67.5L918.8 -60ZM572.9 119.3L935 -22.7L939.8 -9.6ZM558.7 126.4L939 -11.8L941 -6.1ZM566.6 135.3L952 29.4L955.8 44.2ZM600 134.3L958.8 57.4L960.1 64ZM593.3 152.8L967.7 115.7L968.5 125.9ZM590.8 157.5L969.1 134L969.4 141Z" fill="#9cc4ff" opacity="0.85"/>
+<rect x="0" y="0" width="300" height="340" fill="#07070d"/><rect x="300" y="0" width="70" height="340" fill="url(#paperfade-panel-editors-forge)"/>
+<circle cx="450" cy="165" r="104" fill="#07070d"/>
+<g transform="translate(450 165)"><g filter="url(#ink-panel-editors-forge)">
+    <path d="M-70 -14 L52 -14 Q78 -14 86 -2 L40 4 Q30 10 30 22 L30 30 L46 48 L-46 48 L-30 30 L-30 22 Q-30 8 -48 2 Q-70 -2 -70 -14Z" fill="#9cc4ff"/>
+    <rect x="-66" y="-24" width="114" height="10" fill="#9cc4ff"/>
+    <path d="M-8 -40 L22 -86 M4 -38 L48 -70 M-18 -42 L-30 -88 M12 -36 L70 -40 M-26 -38 L-64 -66" stroke="#9cc4ff" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="28" cy="-92" r="3" fill="#9cc4ff"/><circle cx="56" cy="-74" r="2.5" fill="#9cc4ff"/><circle cx="-36" cy="-94" r="2.5" fill="#9cc4ff"/></g>
+    <g><rect x="-88" y="62" width="12" height="9" rx="1.5" fill="none" stroke="#9cc4ff" stroke-width="2"/><rect x="-68" y="62" width="12" height="9" rx="1.5" fill="none" stroke="#9cc4ff" stroke-width="2"/><rect x="-48" y="62" width="12" height="9" rx="1.5" fill="none" stroke="#9cc4ff" stroke-width="2"/><rect x="-28" y="62" width="12" height="9" rx="1.5" fill="none" stroke="#9cc4ff" stroke-width="2"/><rect x="-8" y="62" width="12" height="9" rx="1.5" fill="none" stroke="#9cc4ff" stroke-width="2"/><rect x="12" y="62" width="12" height="9" rx="1.5" fill="none" stroke="#9cc4ff" stroke-width="2"/><rect x="32" y="62" width="12" height="9" rx="1.5" fill="none" stroke="#9cc4ff" stroke-width="2"/><rect x="52" y="62" width="12" height="9" rx="1.5" fill="none" stroke="#9cc4ff" stroke-width="2"/><rect x="72" y="62" width="12" height="9" rx="1.5" fill="none" stroke="#9cc4ff" stroke-width="2"/></g></g>
+<g font-family="'Impact','Haettenschweiler','Arial Narrow Bold','Arial Black',sans-serif">
+  <text x="40" y="118" font-size="44" fill="#9cc4ff" stroke="#07070d" stroke-width="6" paint-order="stroke">EDITOR'S</text>
+  <text x="40" y="166" font-size="44" fill="#9cc4ff" stroke="#07070d" stroke-width="6" paint-order="stroke">FORGE</text>
+</g>
+<g filter="url(#ink-panel-editors-forge)"><path d="M36 183.6L42.1 184L48.2 183.2L54.3 182.4L60.4 183L66.5 182.6L72.6 182.1L78.7 181.1L84.8 181.6L90.9 181.6L97 182.1L103.1 181.9L109.2 180.7L115.3 180.9L121.4 180.5L127.5 180.6L133.6 181.4L139.7 181L145.8 180.7L151.9 181L158 181L164.1 180.7L170.2 181.4L176.3 181.3L182.4 181.2L188.5 181.6L194.6 181L200.7 182.3L206.8 182.4L212.9 182L219 182.4L225.1 181.9L231.2 183.1L237.3 182.6L243.4 183L249.5 184L255.6 184.5L261.7 183.5L267.8 183.9L273.9 183.6L280 183.9L280 183.9L273.9 183.6L267.8 183.9L261.7 183.5L255.6 184.5L249.5 184L243.4 184.2L237.3 184.6L231.2 185.4L225.1 184.7L219 185.7L212.9 185.9L206.8 186.3L200.7 186.7L194.6 185.8L188.5 186.7L182.4 185.8L176.3 186.1L170.2 186.3L164.1 185.9L158 186.2L151.9 186.1L145.8 186.1L139.7 186.3L133.6 186.5L127.5 186.4L121.4 185.7L115.3 186.1L109.2 186.1L103.1 186.8L97 186.7L90.9 186.3L84.8 186.2L78.7 184.9L72.6 186L66.5 186.1L60.4 185.8L54.3 185.1L48.2 185.2L42.1 185.2L36 183.6Z" fill="#9cc4ff"/><rect x="262.8" y="182.6" width="30.9" height="0.9" fill="#07070d" opacity="0.8"/><rect x="173.7" y="184.5" width="20.8" height="0.9" fill="#07070d" opacity="0.8"/><rect x="254.6" y="183.4" width="54.4" height="0.9" fill="#07070d" opacity="0.8"/><rect x="251.7" y="184.3" width="58.2" height="0.9" fill="#07070d" opacity="0.8"/><rect x="188.3" y="184.8" width="34.3" height="0.9" fill="#07070d" opacity="0.8"/><rect x="265.2" y="185.3" width="39.9" height="0.9" fill="#07070d" opacity="0.8"/></g>
+<text x="42" y="214" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#9cc4ff">A code-first studio that</text><text x="42" y="234" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#9cc4ff">edits my vertical videos.</text>
+<g transform="translate(42 282)">
+  <rect width="219.4" height="28" fill="#9cc4ff" filter="url(#rough-panel-editors-forge)"/>
+  <text x="11" y="19" font-family="'Cascadia Mono','Consolas','SFMono-Regular',monospace" font-size="13" font-weight="700" fill="#07070d" letter-spacing="1.5">ACTIVE · PRIVATE REPO</text>
+</g>
+<g transform="translate(548 56) rotate(5)">
+    <rect x="-22" y="-22" width="44" height="44" rx="6.16" fill="#a855f7"/>
+    <rect x="-18" y="-18" width="36" height="36" rx="4.4" fill="none" stroke="#07070d" stroke-width="1.6"/>
+    <text x="0" y="7.48" text-anchor="middle" font-family="'Yu Mincho','MS Mincho','Noto Serif CJK JP',serif" font-weight="700" font-size="24.64" fill="#07070d">鍛</text>
+  </g>
+<rect x="8" y="8" width="584" height="324" fill="none" stroke="#9cc4ff" stroke-width="5" filter="url(#ink-panel-editors-forge)"/>
+</svg>

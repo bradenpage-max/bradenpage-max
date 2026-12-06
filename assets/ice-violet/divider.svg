@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 40" width="1200" height="40" role="img" aria-label="">
+<defs>
+  <filter id="ink-divider" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="rough-divider" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="3" result="g"/>
+    <feDisplacementMap in="SourceGraphic" in2="g" scale="1.6" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="tone-divider" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <circle cx="3.5" cy="3.5" r="1.25" fill="#5b21b6"/>
+  </pattern>
+  <linearGradient id="paperfade-divider" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#07070d" stop-opacity="1"/><stop offset="1" stop-color="#07070d" stop-opacity="0"/>
+  </linearGradient>
+  <pattern id="tone-fine-divider" width="4.5" height="4.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <circle cx="2.25" cy="2.25" r="0.75" fill="#5b21b6"/>
+  </pattern>
+  <linearGradient id="fade-divider" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity="1"/>
+  </linearGradient>
+  <radialGradient id="glow-divider"><stop offset="0" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <mask id="fademask-divider"><rect width="100%" height="100%" fill="url(#fade-divider)"/></mask>
+</defs><g filter="url(#ink-divider)"><path d="M20 19.4L49 19.1L78 17.9L107 16.5L136 18.2L165 17.5L194 16.2L223 16.6L252 17L281 17L310 16.8L339 16.1L368 15.7L397 14.8L426 15.5L455 15.1L484 15.6L513 14.6L542 14.8L571 16.1L600 15.7L629 16.4L658 16.2L687 15.1L716 16.2L745 14.9L774 16.9L803 16.2L832 17.6L861 16.2L890 16.3L919 16.4L948 18.1L977 17.7L1006 19.7L1035 20.2L1064 19.3L1093 20.5L1122 18.8L1151 20.4L1180 19.6L1180 19.6L1151 20.4L1122 18.8L1093 20.5L1064 19.3L1035 20.2L1006 21.6L977 20.7L948 22.1L919 21.5L890 21.5L861 22.1L832 24.1L803 23.1L774 24.9L745 22.6L716 24.6L687 24.2L658 24.4L629 26L600 24.3L571 24.6L542 24.1L513 24.5L484 24.7L455 24.1L426 24.1L397 23.7L368 23.6L339 24.2L310 24.5L281 24.5L252 24.6L223 23.6L194 22L165 23.2L136 23L107 20.6L78 21.3L49 21.2L20 19.4Z" fill="#9cc4ff"/><rect x="1060.9" y="21.1" width="57.1" height="0.9" fill="#07070d" opacity="0.8"/><rect x="1030.3" y="19.8" width="51.8" height="0.9" fill="#07070d" opacity="0.8"/><rect x="766.3" y="20.1" width="27" height="0.9" fill="#07070d" opacity="0.8"/><rect x="777.5" y="20.6" width="43.2" height="0.9" fill="#07070d" opacity="0.8"/><rect x="968.4" y="21.6" width="42.2" height="0.9" fill="#07070d" opacity="0.8"/><rect x="767.5" y="19.7" width="70.3" height="0.9" fill="#07070d" opacity="0.8"/></g>
+<circle cx="600" cy="20" r="11" fill="#07070d"/><circle cx="600" cy="20" r="6" fill="#a855f7"/>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" width="600" height="340" role="img" aria-label="DAILY DASHBOARD: One page for the |shape of my day.">
+<defs>
+  <filter id="ink-panel-daily-dashboard" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <filter id="rough-panel-daily-dashboard" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="3" result="g"/>
+    <feDisplacementMap in="SourceGraphic" in2="g" scale="1.6" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <pattern id="tone-panel-daily-dashboard" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <circle cx="3.5" cy="3.5" r="1.25" fill="#5b21b6"/>
+  </pattern>
+  <linearGradient id="paperfade-panel-daily-dashboard" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#07070d" stop-opacity="1"/><stop offset="1" stop-color="#07070d" stop-opacity="0"/>
+  </linearGradient>
+  <pattern id="tone-fine-panel-daily-dashboard" width="4.5" height="4.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <circle cx="2.25" cy="2.25" r="0.75" fill="#5b21b6"/>
+  </pattern>
+  <linearGradient id="fade-panel-daily-dashboard" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity="1"/>
+  </linearGradient>
+  <radialGradient id="glow-panel-daily-dashboard"><stop offset="0" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <mask id="fademask-panel-daily-dashboard"><rect width="100%" height="100%" fill="url(#fade-panel-daily-dashboard)"/></mask>
+</defs>
+<rect width="600" height="340" fill="#07070d"/>
+<rect x="300" y="0" width="300" height="340" fill="url(#tone-panel-daily-dashboard)" opacity="0.35"/>
+<path d="M567.8 166.6L970 167.1L969.9 176.6ZM590.6 178L968.5 205L967 220.9ZM570.3 182.6L964.8 238.3L964.2 242.6ZM583.2 194.8L958.2 275.1L956.7 281.8ZM581.9 199.7L954.3 291.9L951.4 303ZM564.4 202.3L946.9 318.4L941.8 334ZM547.8 201.8L938.5 343.1L934.7 353.3ZM542.1 209.2L919.9 387.8L917.7 392.2ZM545.4 216.5L909.1 409.2L905.9 415.1ZM585.9 245.6L900.7 424.4L893.7 436.2ZM534.8 228.7L870.5 471L860.7 483.9ZM531.1 242.8L830.1 519.9L820.3 530ZM550.8 273.9L806.3 543.7L800.3 549.3ZM522.7 257.3L776.8 569.5L766.3 577.7ZM528.3 267.6L767.7 576.7L763.2 580.1ZM508.4 277.5L695 623.6L683.8 629.5ZM492.8 262.9L661.6 640L654.5 643.1ZM480.6 267L607.2 660.7L591.5 665.4ZM475.3 317.1L538.4 677.4L532.1 678.5ZM463.2 265.6L520.1 680.3L515.2 680.9ZM453.1 313.6L467.6 684.7L454.3 685ZM441.6 294.1L419.5 684.1L412.8 683.7ZM436.5 274.1L390.2 681.5L381.9 680.5ZM424.2 301.3L360.6 677.3L345.7 674.4ZM418.5 308.9L343.3 673.9L334.3 672ZM402.4 306.2L287.4 658.9L280.3 656.5ZM392.8 294.7L246.8 643.6L234 638ZM393.7 288.2L239.4 640.5L228.3 635.4ZM364.2 298L173.4 605.3L162.7 598.4ZM384.4 252.8L143.3 584.9L134.2 578.1ZM384.6 248.3L133.9 577.9L123.7 569.9ZM355.6 266.1L98.3 548L92 542.1ZM351.1 249.6L56.8 505.3L53 500.9ZM336 254.4L43.1 488.7L38.5 482.9ZM316.9 246.8L10.5 442.9L3.3 431.3ZM329.2 225.9L-12.4 402.8L-16.2 395.3ZM307.5 229.3L-22.1 383L-25.8 374.9ZM324.4 195.4L-53.5 294.9L-57.3 279.4ZM336.7 191L-55.7 286.2L-58 276.1ZM349.8 181.7L-62.2 254.8L-63.7 245.9ZM314.5 174.4L-68.3 207.4L-69.2 194.2ZM324.8 168.5L-69.7 183.4L-69.9 175.8ZM295.4 151.2L-68.5 125.3L-67.3 112.1ZM297.4 147.5L-67.1 110.5L-66 100.9ZM320.2 112.2L-33.9 -25.2L-29.2 -37ZM349.4 119.7L-25.8 -44.9L-22.6 -52ZM360.7 119.8L-16.1 -65.5L-11.9 -73.9ZM341.8 99.3L2.1 -99.2L8.8 -110.2ZM343.9 92.4L17 -123L24.7 -134.2ZM373.4 98.2L53.2 -171.1L63.5 -182.8ZM369.6 88.8L69.6 -189.5L75.5 -195.7ZM345 48.6L98.4 -218.2L105 -224.1ZM388.3 52.7L192.6 -286.8L206.5 -294.5ZM382.9 32.5L210.5 -296.6L219.8 -301.3ZM406.2 60.5L243.7 -312.3L254.1 -316.7ZM431 59.9L352 -345.7L363.3 -347.7ZM437 58.2L380.4 -350.3L393.9 -352ZM437.6 17L404.3 -353L409.2 -353.4ZM450.1 60.2L446.7 -355L454.4 -355ZM453.6 38.5L457.6 -354.9L472.2 -354.5ZM467.9 63.4L534 -348.2L546.1 -346ZM483.4 10.2L553.7 -344.5L565.5 -342ZM502.7 21.7L622.8 -325.5L636.1 -320.5ZM496.3 57.6L649.4 -315.2L662.4 -309.6ZM520.2 44.8L706.5 -287.4L717.9 -280.7ZM522.5 76.3L775.1 -240.8L783.3 -234.1ZM521.3 89.8L804.9 -215.1L810.5 -209.7ZM547.7 66.9L814.7 -205.7L819.1 -201.3ZM565.9 63L836.5 -182.9L844.2 -174.1ZM533.7 102.3L861.3 -153.1L871.1 -140ZM550.3 108.8L901.7 -92.7L905.3 -86.2ZM577.9 102.3L914.3 -69.2L919.6 -58.4ZM563.8 119.1L929.2 -37L935.2 -22ZM571.5 123.9L940.9 -6.4L944.1 2.9ZM593.9 127.2L952.2 30.2L953.6 35.5ZM577.4 140L959.4 60.4L961.1 69.3ZM561.5 151L965.7 98.1L966.2 102.6ZM591.4 155L968.5 125L968.9 131.9ZM565.1 164.1L969.9 156.2L970 165.9Z" fill="#9cc4ff" opacity="0.85"/>
+<rect x="0" y="0" width="300" height="340" fill="#07070d"/><rect x="300" y="0" width="70" height="340" fill="url(#paperfade-panel-daily-dashboard)"/>
+<circle cx="450" cy="165" r="104" fill="#07070d"/>
+<g transform="translate(450 165)"><g filter="url(#ink-panel-daily-dashboard)">
+    <path d="M-60 0 A60 60 0 0 1 60 0Z" fill="url(#tone-fine-panel-daily-dashboard)" stroke="#9cc4ff" stroke-width="5"/>
+    <path d="M-72 0L-96 0" stroke="#9cc4ff" stroke-width="5" stroke-linecap="round"/><path d="M-66.5 -27.6L-88.7 -36.7" stroke="#9cc4ff" stroke-width="5" stroke-linecap="round"/><path d="M-50.9 -50.9L-67.9 -67.9" stroke="#9cc4ff" stroke-width="5" stroke-linecap="round"/><path d="M-27.6 -66.5L-36.7 -88.7" stroke="#9cc4ff" stroke-width="5" stroke-linecap="round"/><path d="M0 -72L0 -96" stroke="#9cc4ff" stroke-width="5" stroke-linecap="round"/><path d="M27.6 -66.5L36.7 -88.7" stroke="#9cc4ff" stroke-width="5" stroke-linecap="round"/><path d="M50.9 -50.9L67.9 -67.9" stroke="#9cc4ff" stroke-width="5" stroke-linecap="round"/><path d="M66.5 -27.6L88.7 -36.7" stroke="#9cc4ff" stroke-width="5" stroke-linecap="round"/><path d="M72 0L96 0" stroke="#9cc4ff" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-100 0 L100 0" stroke="#9cc4ff" stroke-width="6"/>
+    <rect x="-90" y="14" width="52" height="28" rx="3" fill="none" stroke="#9cc4ff" stroke-width="3"/><rect x="-90" y="50" width="52" height="28" rx="3" fill="#9cc4ff" stroke="#9cc4ff" stroke-width="3"/><rect x="-26" y="14" width="52" height="28" rx="3" fill="#9cc4ff" stroke="#9cc4ff" stroke-width="3"/><rect x="-26" y="50" width="52" height="28" rx="3" fill="none" stroke="#9cc4ff" stroke-width="3"/><rect x="38" y="14" width="52" height="28" rx="3" fill="none" stroke="#9cc4ff" stroke-width="3"/><rect x="38" y="50" width="52" height="28" rx="3" fill="none" stroke="#9cc4ff" stroke-width="3"/></g></g>
+<g font-family="'Impact','Haettenschweiler','Arial Narrow Bold','Arial Black',sans-serif">
+  <text x="40" y="118" font-size="44" fill="#9cc4ff" stroke="#07070d" stroke-width="6" paint-order="stroke">DAILY</text>
+  <text x="40" y="166" font-size="44" fill="#9cc4ff" stroke="#07070d" stroke-width="6" paint-order="stroke">DASHBOARD</text>
+</g>
+<g filter="url(#ink-panel-daily-dashboard)"><path d="M36 183.6L42.1 183.3L48.2 183.2L54.3 182.3L60.4 181.9L66.5 182L72.6 182.6L78.7 182.4L84.8 181L90.9 181.5L97 181.7L103.1 182L109.2 181.5L115.3 180.9L121.4 180.9L127.5 181.5L133.6 181.2L139.7 180.8L145.8 181.7L151.9 181L158 180.9L164.1 180.4L170.2 181.6L176.3 181.2L182.4 181.1L188.5 181.2L194.6 181.8L200.7 182L206.8 182.4L212.9 182.2L219 181.5L225.1 181.9L231.2 182.7L237.3 182.3L243.4 183.3L249.5 184.3L255.6 183.8L261.7 183.4L267.8 183.8L273.9 184L280 183.7L280 183.7L273.9 184L267.8 183.8L261.7 183.4L255.6 183.8L249.5 184.3L243.4 184.5L237.3 184.3L231.2 185.3L225.1 185L219 184.7L212.9 185.7L206.8 186.2L200.7 185.9L194.6 186.1L188.5 186.2L182.4 186.2L176.3 186.2L170.2 186.5L164.1 185.3L158 186.8L151.9 186.4L145.8 186.8L139.7 186.8L133.6 186.5L127.5 187L121.4 186.6L115.3 186.1L109.2 187.1L103.1 187.1L97 186.2L90.9 185.9L84.8 185.3L78.7 186.1L72.6 186.2L66.5 185.3L60.4 185L54.3 184.7L48.2 185.4L42.1 184.6L36 183.6Z" fill="#9cc4ff"/><rect x="240.8" y="185.7" width="72.4" height="0.9" fill="#07070d" opacity="0.8"/><rect x="196.8" y="183.9" width="26.8" height="0.9" fill="#07070d" opacity="0.8"/><rect x="176.6" y="184.4" width="66.7" height="0.9" fill="#07070d" opacity="0.8"/><rect x="185.5" y="185" width="50" height="0.9" fill="#07070d" opacity="0.8"/><rect x="249.5" y="182.6" width="27.7" height="0.9" fill="#07070d" opacity="0.8"/><rect x="225.9" y="183.2" width="51.1" height="0.9" fill="#07070d" opacity="0.8"/></g>
+<text x="42" y="214" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#9cc4ff">One page for the</text><text x="42" y="234" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#9cc4ff">shape of my day.</text>
+<g transform="translate(42 282)">
+  <rect width="247.60000000000002" height="28" fill="#9cc4ff" filter="url(#rough-panel-daily-dashboard)"/>
+  <text x="11" y="19" font-family="'Cascadia Mono','Consolas','SFMono-Regular',monospace" font-size="13" font-weight="700" fill="#07070d" letter-spacing="1.5">CLAUDE APP · NO REPO YET</text>
+</g>
+<g transform="translate(548 56) rotate(5)">
+    <rect x="-22" y="-22" width="44" height="44" rx="6.16" fill="#a855f7"/>
+    <rect x="-18" y="-18" width="36" height="36" rx="4.4" fill="none" stroke="#07070d" stroke-width="1.6"/>
+    <text x="0" y="7.48" text-anchor="middle" font-family="'Yu Mincho','MS Mincho','Noto Serif CJK JP',serif" font-weight="700" font-size="24.64" fill="#07070d">日</text>
+  </g>
+<rect x="8" y="8" width="584" height="324" fill="none" stroke="#9cc4ff" stroke-width="5" filter="url(#ink-panel-daily-dashboard)"/>
+</svg>
