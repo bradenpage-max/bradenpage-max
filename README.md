@@ -105,6 +105,18 @@ Always a student. Always becoming.
   <img src="assets/ice-violet/divider.svg" alt="" width="100%">
 </p>
 
+### 🎨 New panel: J.A.R.V.I.S. Awakens
+
+<p align="center">
+  <img src="assets/ice-violet/panel-awakens.svg" alt="J.A.R.V.I.S. Awakens: an original manga panel of a creator at a desk at night, two claps, and a glowing assistant orb waking up" width="100%">
+</p>
+
+<sub><i>Original artwork, drawn in code for this profile. Two claps wake him up for real.</i></sub>
+
+<p align="center">
+  <img src="assets/ice-violet/divider.svg" alt="" width="100%">
+</p>
+
 ### 📜 Latest from the Archive
 
 **December 2026 · J.A.R.V.I.S. update**
