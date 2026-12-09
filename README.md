@@ -102,6 +102,20 @@ Always a student. Always becoming.
 </table>
 
 <p align="center">
+  <img src="assets/ice-violet/divider.svg" alt="" width="100%">
+</p>
+
+### 📜 Latest from the Archive
+
+**December 2026 · J.A.R.V.I.S. update**
+
+- 🎮 **Gaming pause:** he goes quiet while a game is open and comes back to standby when it closes. *(new, still in testing)*
+- 🔮 **Desktop orb:** a small floating button on my screen that opens him in one click.
+- 🚪 **Guest greeting:** he welcomes visitors in my own words and emails me when guests arrive.
+
+<sub><i>Built with AI, tested on my own PC.</i></sub>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/ice-violet/tile-how.svg">
     <img src="assets/ice-violet/tile-how.svg" alt="How I build" width="300">
